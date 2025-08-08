@@ -1,0 +1,81 @@
+[
+    {
+        "student_id": "2001230843",
+        "name": "Nguyen Van A",
+        "math": 8.5,
+        "literature": 7.0,
+        "role_access": [
+            "teacher",
+            "admin",
+            "user_S001"
+        ]
+    },
+    {
+        "student_id": "2001230842",
+        "name": "Tran Thi B",
+        "math": 9.0,
+        "literature": 8.5,
+        "role_access": [
+            "teacher",
+            "admin",
+            "user_S002"
+        ]
+    },
+    {
+        "student_id": "2001230841",
+        "name": "Le Van C",
+        "math": 6.0,
+        "literature": 5.5,
+        "role_access": [
+            "user_S003"
+        ]
+    },
+    {
+        "student_id": "2001230840",
+        "name": "Pham Thi D",
+        "math": 7.5,
+        "literature": 9.0,
+        "role_access": [
+            "admin",
+            "user_S004"
+        ]
+    },
+    {
+        "student_id": "2001230839",
+        "name": "Hoang Van E",
+        "math": 9.5,
+        "literature": 6.5,
+        "role_access": [
+            "teacher",
+            "user_S005"
+        ]
+    },
+    {
+        "student_id": "2001230838",
+        "name": "Do Thi F",
+        "math": 8.0,
+        "literature": 8.0,
+        "role_access": [
+            "user_S006"
+        ]
+    },
+    {
+        "student_id": "2001230837",
+        "name": "Vo Van G",
+        "math": 5.0,
+        "literature": 4.5,
+        "role_access": [
+            "user_S007"
+        ]
+    },
+    {
+        "student_id": "2001230836",
+        "name": "Nguyen Thi H",
+        "math": 7.0,
+        "literature": 8.5,
+        "role_access": [
+            "teacher",
+            "user_S008"
+        ]
+    }
+]
